@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurace Stará kotelna</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <img src="images/logo.png" alt="Logo Stará kotelna" id="logo">
+        <nav>
+            <ul>
+                <li><a href="index.html">Úvodní stránka</a></li>
+                <li><a href="o-nas.html">O nás</a></li>
+                <li><a href="jidelni-listek.html">Jídelní lístek</a></li>
+                <li><a href="denni-menu.html">Denní nabídka</a></li>
+                <li><a href="napojovy-listek.html">Nápojový lístek</a></li>
+                <li><a href="galerie.html">Fotogalerie</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+                <li><a href="rezervace.html">Rezervace</a></li><main>
+    <h1>Rezervace</h1>
+    <p>Rezervujte si stůl v naší restauraci a zajistěte si příjemný večer s kvalitním jídlem!</p>
+    
+    <h2>Jak rezervovat</h2>
+    <p><strong>Telefon:</strong> +420 272 65 71 95<br>
+    <strong>Email:</strong> info@starakotelna.cz</p>
+    
+    <h2>Rezervační formulář</h2>
+    <form>
+        <p>
+            <label for="jmeno">Jméno a příjmení:</label><br>
+            <input type="text" id="jmeno" name="jmeno" required>
+        </p>
+        
+        <p>
+            <label for="telefon">Telefon:</label><br>
+            <input type="tel" id="telefon" name="telefon" required>
+        </p>
+        
+        <p>
+            <label for="datum">Datum:</label><br>
+            <input type="date" id="datum" name="datum" required>
+        </p>
+        
+        <p>
+            <label for="cas">Čas:</label><br>
+            <input type="time" id="cas" name="cas" required>
+        </p>
+        
+        <p>
+            <label for="pocet">Počet osob:</label><br>
+            <select id="pocet" name="pocet" required>
+                <option value="">Vyberte počet osob</option>
+                <option value="1">1 osoba</option>
+                <option value="2">2 osoby</option>
+                <option value="3">3 osoby</option>
+                <option value="4">4 osoby</option>
+                <option value="5">5 osob</option>
+                <option value="6+">6 a více osob</option>
+            </select>
+        </p>
+        
+        <p>
+            <label for="poznamka">Poznámka:</label><br>
+            <textarea id="poznamka" name="poznamka" rows="4" cols="50"></textarea>
+        </p>
+        
+        <p>
+            <button type="submit">Odeslat rezervaci</button>
+        </p>
+    </form>
+    
+    <h2>Důležité informace</h2>
+    <p>• Rezervace je možná minimálně 24 hodin předem<br>
+    • Pro skupiny nad 10 osob volejte přímo<br>
+    • Potvrzení rezervace obdržíte do 2 hodin</p>
+</main>
+
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Vítejte ve Staré kotelně!</h1>
+        <p>Tady bude úvodní text o vaší restauraci...</p>
+    </main>
+    <footer>
+        <p>&copy; 2025 Restaurace Stará kotelna</p>
+    </footer>
+</body>
+</html>

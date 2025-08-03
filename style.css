@@ -1,0 +1,550 @@
+/* Reset a základní nastavení */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fefefe;
+}
+
+/* Header a navigace */
+header {
+    background: linear-gradient(135deg, #f8f4f0 0%, #fff 100%);
+    padding: 20px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+#logo {
+    max-width: 250px;
+    height: auto;
+    margin-bottom: 15px;
+    transition: transform 0.3s ease;
+}
+
+#logo:hover {
+    transform: scale(1.05);
+}
+
+/* Navigace */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+nav ul li {
+    margin: 5px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #6B4423;
+    padding: 12px 20px;
+    border-radius: 25px;
+    background: white;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    border: 2px solid transparent;
+}
+
+nav ul li a:hover {
+    background: #6B4423;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(107, 68, 35, 0.3);
+}
+
+/* Hlavní obsah */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #6B4423;
+    font-size: 2.5em;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #8B6B47;
+    font-size: 1.8em;
+    margin: 30px 0 15px 0;
+    border-bottom: 2px solid #E8D5C4;
+    padding-bottom: 10px;
+}
+
+p {
+    font-size: 1.1em;
+    margin-bottom: 20px;
+    color: #555;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+}
+
+/* Seznamy */
+ul {
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+ul li {
+    background: #f9f6f3;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 10px;
+    border-left: 4px solid #6B4423;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+}
+
+ul li:hover {
+    transform: translateX(5px);
+    background: #f5f1ec;
+}
+
+/* Formuláře */
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: left;
+    background: #f9f6f3;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+label {
+    font-weight: bold;
+    color: #6B4423;
+    display: block;
+    margin-bottom: 5px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #E8D5C4;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #6B4423;
+    box-shadow: 0 0 10px rgba(107, 68, 35, 0.2);
+}
+
+button {
+    background: linear-gradient(135deg, #6B4423 0%, #8B6B47 100%);
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 25px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+    margin-top: 20px;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(107, 68, 35, 0.4);
+}
+
+/* Footer */
+footer {
+    background: #6B4423;
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 50px;
+}
+
+/* Responzivní design pro mobily */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    nav ul li {
+        margin: 3px 0;
+    }
+    
+    nav ul li a {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+    
+    #logo {
+        max-width: 200px;
+    }
+    
+    h1 {
+        font-size: 2em;
+    }
+    
+    main {
+        padding: 20px 15px;
+    }
+}
+/* Vylepšený responzivní design */
+
+/* Tablety */
+@media (max-width: 1024px) {
+    main {
+        padding: 30px 15px;
+    }
+    
+    h1 {
+        font-size: 2.2em;
+    }
+    
+    #logo {
+        max-width: 220px;
+    }
+}
+
+/* Mobilní telefony - velké */
+@media (max-width: 768px) {
+    header {
+        padding: 15px 10px;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 3px;
+    }
+    
+    nav ul li {
+        margin: 2px 0;
+        width: 90%;
+    }
+    
+    nav ul li a {
+        padding: 12px 20px;
+        font-size: 15px;
+        display: block;
+        text-align: center;
+        width: 100%;
+    }
+    
+    #logo {
+        max-width: 180px;
+    }
+    
+    h1 {
+        font-size: 1.8em;
+        margin-bottom: 20px;
+    }
+    
+    h2 {
+        font-size: 1.4em;
+    }
+    
+    p {
+        font-size: 1.05em;
+        padding: 0 10px;
+    }
+    
+    form {
+        margin: 0 10px;
+        padding: 20px;
+    }
+    
+    ul {
+        margin: 0 10px;
+    }
+}
+
+/* Mobilní telefony - malé */
+@media (max-width: 480px) {
+    header {
+        padding: 10px 5px;
+    }
+    
+    #logo {
+        max-width: 150px;
+    }
+    
+    nav ul li a {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+    
+    h1 {
+        font-size: 1.6em;
+        margin-bottom: 15px;
+    }
+    
+    h2 {
+        font-size: 1.2em;
+        margin: 20px 0 10px 0;
+    }
+    
+    p {
+        font-size: 1em;
+        margin-bottom: 15px;
+    }
+    
+    ul li {
+        padding: 12px;
+        font-size: 0.95em;
+    }
+    
+    form {
+        padding: 15px;
+        margin: 0 5px;
+    }
+    
+    input, select, textarea {
+        padding: 10px;
+        font-size: 14px;
+    }
+    
+    button {
+        padding: 12px 25px;
+        font-size: 16px;
+    }
+    
+    main {
+        padding: 20px 10px;
+    }
+}
+
+/* Velmi malé mobily */
+@media (max-width: 360px) {
+    #logo {
+        max-width: 130px;
+    }
+    
+    h1 {
+        font-size: 1.4em;
+    }
+    
+    nav ul li a {
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+    
+    form {
+        padding: 12px;
+    }
+    
+    main {
+        padding: 15px 8px;
+    }
+}
+<main>
+    <h1>Fotogalerie</h1>
+    <div class="gallery">
+        <img src="images/photo1.jpg" alt="Fotka 1">
+        <img src="images/photo2.jpg" alt="Fotka 2">
+        <img src="images/photo3.jpg" alt="Fotka 3">
+        <!-- Přidej další obrázky stejným způsobem -->
+    </div>
+</main>
+/* Fotogalerie */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.gallery img {
+    max-width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+/* Mobilní menu */
+#menu-toggle {
+    display: none;
+    background: #6B4423;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 10px 0;
+}
+
+@media (max-width: 768px) {
+    #menu-toggle {
+        display: block;
+    }
+    
+    #nav-menu {
+        display: none;
+    }
+    
+    #nav-menu.show {
+        display: block;
+    }
+}
+/* Dodatečné styly pro kompletní menu */
+.menu-list h3 {
+    color: #6B4423;
+    font-size: 1.2em;
+    margin: 15px 0 10px 0;
+    text-align: center;
+}
+
+.menu-list.sides {
+    max-width: 400px;
+}
+
+@media (max-width: 768px) {
+    .menu-list.sides {
+        max-width: 100%;
+    }
+}
+/* Kontaktní stránka */
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.contact-info, .contact-form {
+    background: #f9f6f3;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.contact-item {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: white;
+    border-radius: 10px;
+    border-left: 4px solid #6B4423;
+}
+
+.contact-item strong {
+    color: #6B4423;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.contact-item a {
+    color: #6B4423;
+    text-decoration: none;
+}
+
+.contact-item a:hover {
+    text-decoration: underline;
+}
+
+/* Formulář */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #6B4423;
+}
+
+.checkbox-label {
+    display: inline !important;
+    margin-left: 8px;
+    font-weight: normal !important;
+}
+
+.form-group input[type="checkbox"] {
+    width: auto;
+    margin-right: 5px;
+}
+
+.form-message {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.form-message.success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.form-message.error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* Responzivní design */
+@media (max-width: 768px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 10px;
+    }
+    
+    .contact-info, .contact-form {
+        padding: 20px;
+    }
+}
+/* Google Maps */
+.map-container {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.map-wrapper {
+    max-width: 800px;
+    margin: 20px auto;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.map-note {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #6B4423;
+    font-size: 1.1em;
+}
+
+@media (max-width: 768px) {
+    .map-wrapper iframe {
+        height: 300px;
+    }
+}
